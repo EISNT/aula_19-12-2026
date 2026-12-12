@@ -2,8 +2,12 @@
 
 ## Começar testes de aula
 add info
+mais info da aula 06
 
-## Add info online 01
+## Add info online 00
+
+## Add info offline 01
+Mais info
 
 ## Add info online 02
 
@@ -11,3 +15,6 @@ add info
 info offline
 
 ## add info offline o4
+
+
+## Add aula 06 branch
